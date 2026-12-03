@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.2.4",
-  "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.2.4.apk",
-  "changelog": "Numeric Planner routes can use spare capacity for partial pickups from additional contracts when that produces a shorter complete route. Delivery-first remains valid when better. Existing saved routes are not replanned: create a brand-new fully numeric haul after installing v1.2.4. Physical-device routing acceptance remains pending.",
-  "sha256": "31cae05242cbbbd6cd50c23f07d6b3f015c8d1826ec363f5c33c78fe5a001d11",
-  "applicationId": "com.schauler.app"
+    "changelog":  "v1.3.0: Real Stanton/Pyro/Nyx distances \u0026 826 UEX terminals, searchable location picker, 64-bit solver fix, Hauler Link PC companion sync + QR pairing, Trader Backhaul top-ups, Freight Elevator crate breakdowns, persistent Session aUEC/hr ledger, and on-device mobiGlas OCR scanner.",
+    "versionName":  "1.3.0",
+    "applicationId":  "com.schauler.app",
+    "sha256":  "b9701cf1e9f8933f14976b70da8d12394bfddca379ff7fff89538645a46fa82f",
+    "versionCode":  30,
+    "apkUrl":  "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.0.apk"
 }

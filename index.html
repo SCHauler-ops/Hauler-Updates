@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hauler · Downloads</title>
+  <style>
+    :root {
+      --bg: #020408;
+      --panel: #0A121A;
+      --cyan: #00D1FF;
+      --good: #00FFA3;
+      --warn: #FFD166;
+      --text: #E1F5FE;
+      --muted: #78909C;
+      --border: #1B3A4D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: radial-gradient(circle at top, #07131d 0%, var(--bg) 65%);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .header { text-align: center; margin-bottom: 32px; }
+    .wordmark {
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: 8px;
+      color: var(--cyan);
+      margin: 0;
+    }
+    .sub {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin-top: 6px;
+      text-transform: uppercase;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: rgba(10, 18, 26, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .card.primary { border-color: var(--cyan); }
+    .tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--cyan);
+      margin-bottom: 10px;
+    }
+    .tag.good { color: var(--good); border-color: rgba(0,255,163,0.4); }
+    h2 { margin: 0 0 8px; font-size: 18px; }
+    p { margin: 0 0 14px; color: var(--muted); font-size: 13px; }
+    .btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.8px;
+      padding: 12px 14px;
+      border-radius: 4px;
+      background: var(--cyan);
+      color: #000;
+      text-transform: uppercase;
+    }
+    .btn.secondary {
+      background: rgba(0, 209, 255, 0.12);
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+    }
+    .sha {
+      margin-top: 10px;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 10px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .steps li { margin-bottom: 8px; font-size: 13px; color: var(--text); }
+    .note {
+      border-color: rgba(255, 209, 102, 0.5);
+      background: rgba(255, 209, 102, 0.06);
+      font-size: 12px;
+      color: var(--warn);
+    }
+    code {
+      background: rgba(27, 58, 77, 0.4);
+      padding: 1px 5px;
+      border-radius: 3px;
+      color: var(--cyan);
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <h1 class="wordmark">HAULER</h1>
+      <div class="sub">Shipboard Logistics · Official v1.3.0 Downloads</div>
+    </div>
+
+    <div class="grid">
+      <div class="card primary">
+        <div class="tag good">WINDOWS 10 / 11 · STANDALONE</div>
+        <h2>Hauler PC Companion</h2>
+        <p>Lightweight translucent in-game overlay + automatic <code>Game.log</code> contract tracker, gRPC ship telemetry, and LAN sync for your phone. Single <code>.exe</code> — no .NET install needed.</p>
+        <a class="btn" href="https://github.com/SCHauler-ops/Hauler-Updates/releases/download/companion-v1.3.0/HaulerCompanion-v1.3.0-win-x64.exe">Download PC Companion v1.3.0 (.exe)</a>
+        <div class="sha">SHA-256: 2068cef1a994e5f035f9283c7af9341c3361b6acb93918631129511cedd29d3b</div>
+      </div>
+
+      <div class="card">
+        <div class="tag">ANDROID · v1.3.0</div>
+        <h2>Hauler Android App</h2>
+        <p>Existing users receive v1.3.0 automatically via in-app update. For first-time installs, download the signed APK directly below.</p>
+        <a class="btn secondary" href="https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.0.apk">Download Android APK v1.3.0</a>
+        <div class="sha">SHA-256: b9701cf1e9f8933f14976b70da8d12394bfddca379ff7fff89538645a46fa82f</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 16px;">
+      <div class="tag">QUICK SETUP</div>
+      <ol class="steps">
+        <li>Run <strong>HaulerCompanion-v1.3.0-win-x64.exe</strong> on your Star Citizen PC (keeps in system tray; use Star Citizen in <strong>Borderless Windowed</strong> mode).</li>
+        <li>Click <code>OPEN</code> on the HUD (or press <code>Alt+Shift+H</code>) → open <strong>SETTINGS</strong> → click <strong>ENSURE GRPC_CLIENT_SERVER_ENABLED=true</strong> once (then restart RSI Launcher if prompted).</li>
+        <li>On Android Hauler, tap <strong>PAIR PC COMPANION</strong> → <strong>SCAN QR</strong> and scan the QR code shown in the PC overlay.</li>
+      </ol>
+      <p style="margin-bottom:0;"><strong>Overlay Hotkeys:</strong> <code>Alt+H</code> Show/Hide · <code>Alt+Shift+H</code> Compact HUD ↔ Interactive · <code>Alt+[</code> / <code>Alt+]</code> Opacity · <code>Alt+Shift+L</code> Lock/Unlock Drag</p>
+    </div>
+
+    <div class="card note">
+      <strong>Windows SmartScreen &amp; Anti-Cheat:</strong> Because the companion binary is unsigned, Windows Defender SmartScreen may show <em>More info → Run anyway</em> on first launch — verify the SHA-256 checksum above if unsure. The overlay uses standard external desktop windows with zero game injection or memory reading (EasyAntiCheat-safe). Allow <strong>Private Network</strong> access if Windows Firewall prompts so your phone can connect over Wi-Fi.
+    </div>
+  </div>
+</body>
+</html>

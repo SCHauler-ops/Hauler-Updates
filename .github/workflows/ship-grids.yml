@@ -1,0 +1,41 @@
+name: Refresh ship cargo grids
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # every Monday 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download latest game data
+        run: curl -fsSL --retry 3 -o /tmp/ships.json https://raw.githubusercontent.com/StarCitizenWiki/scunpacked-data/master/ships.json
+      - name: Build ship_cargo_grids.json
+        run: |
+          python tools/build_ship_grids.py /tmp/ships.json /tmp/ship_cargo_grids.json
+          # Only publish when the ship list actually changed (ignore the timestamp).
+          if [ -f ship_cargo_grids.json ] && \
+             [ "$(python -c 'import json;print(json.load(open("ship_cargo_grids.json"))["entries"])')" = \
+               "$(python -c 'import json;print(json.load(open("/tmp/ship_cargo_grids.json"))["entries"])')" ]; then
+            echo "No ship changes."
+          else
+            cp /tmp/ship_cargo_grids.json ship_cargo_grids.json
+          fi
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- ship_cargo_grids.json && git ls-files --error-unmatch ship_cargo_grids.json >/dev/null 2>&1; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ship_cargo_grids.json
+          git commit -m "Refresh ship cargo grids"
+          git push

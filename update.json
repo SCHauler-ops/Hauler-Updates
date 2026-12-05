@@ -1,8 +1,8 @@
 {
-    "changelog": "v1.3.3: Colour-coded Loadmaster. Each contract keeps one colour across the cargo grid and its stop and cargo cards, grid cells show which drop-off stop they belong to (1 = next stop), and split deliveries show one block per stop. No PC Companion update needed.",
-    "versionName": "1.3.3",
+    "changelog": "v1.3.4: Ship-shaped cargo grids, exact box sizes from contract data, a warning when boxes are too big for your ship, an automatic trade ledger with profit in your session total, and alerts for cargo that can't fit or failed trades. Update the PC Companion to v1.3.4 too.",
+    "versionName": "1.3.4",
     "applicationId": "com.schauler.app",
-    "sha256": "9ef0ba793adbd887d15239b7e5d801e2df36066be094ace0f3440a9af4fb14f5",
-    "versionCode": 33,
-    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.3.apk"
+    "sha256": "ecde5879636873363ad4c09fe9f818a183f2a624d7a9df081b67f7a81154b45a",
+    "versionCode": 34,
+    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.4.apk"
 }

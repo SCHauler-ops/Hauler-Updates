@@ -1,8 +1,8 @@
 {
-    "changelog":  "v1.3.1: Hands-free multi-contract hauling. PC Companion no longer assumes the pickup is your current station, learns station positions automatically, and reads contracts from the mobiGlas screen (Alt+Shift+S to retry). Live QR scanner for PC pairing, Loadmaster cargo grid for every ship, detour warnings for extra jump-gate hops, and Live Haul auto-advance fixes. Update the PC Companion to v1.3.1 too.",
-    "versionName":  "1.3.1",
-    "applicationId":  "com.schauler.app",
-    "sha256":  "71b1c53a5c068eb98e72d1df05818dc2be3d2c4ce705b9aaf3244ea61b2b7cb7",
-    "versionCode":  31,
-    "apkUrl":  "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.1.apk"
+    "changelog": "v1.3.2: The Loadmaster now shows each ship's real in-game cargo grids (100+ ships, with stack heights, next drop nearest the ramp), and new ships are added automatically every week. Smoother, more responsive UI with better small-screen, large-text and keyboard handling. No PC Companion update needed.",
+    "versionName": "1.3.2",
+    "applicationId": "com.schauler.app",
+    "sha256": "8072b856957d9cd952e676dc99f2f025929d76d945d9364b9f0ed758b7a3859c",
+    "versionCode": 32,
+    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.2.apk"
 }

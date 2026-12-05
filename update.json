@@ -1,8 +1,8 @@
 {
-    "changelog": "v1.3.2: The Loadmaster now shows each ship's real in-game cargo grids (100+ ships, with stack heights, next drop nearest the ramp), and new ships are added automatically every week. Smoother, more responsive UI with better small-screen, large-text and keyboard handling. No PC Companion update needed.",
-    "versionName": "1.3.2",
+    "changelog": "v1.3.3: Colour-coded Loadmaster. Each contract keeps one colour across the cargo grid and its stop and cargo cards, grid cells show which drop-off stop they belong to (1 = next stop), and split deliveries show one block per stop. No PC Companion update needed.",
+    "versionName": "1.3.3",
     "applicationId": "com.schauler.app",
-    "sha256": "8072b856957d9cd952e676dc99f2f025929d76d945d9364b9f0ed758b7a3859c",
-    "versionCode": 32,
-    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.2.apk"
+    "sha256": "9ef0ba793adbd887d15239b7e5d801e2df36066be094ace0f3440a9af4fb14f5",
+    "versionCode": 33,
+    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.3.apk"
 }

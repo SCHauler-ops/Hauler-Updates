@@ -1,8 +1,8 @@
 {
-    "changelog": "v1.3.4: Ship-shaped cargo grids, exact box sizes from contract data, a warning when boxes are too big for your ship, an automatic trade ledger with profit in your session total, and alerts for cargo that can't fit or failed trades. Update the PC Companion to v1.3.4 too.",
-    "versionName": "1.3.4",
+    "changelog": "v1.3.5: Interstellar route star map with jump-gate hints for Stanton, Pyro and Nyx, a rotatable 3D cargo hologram, better contract scanning with mobiGlas-style names and matching colours, trader upgrades, offline ship list, crate splits that fit your ship, and many fixes (camera crash, back button, number fields). Update the PC Companion to v1.3.5 too.",
+    "versionName": "1.3.5",
     "applicationId": "com.schauler.app",
-    "sha256": "ecde5879636873363ad4c09fe9f818a183f2a624d7a9df081b67f7a81154b45a",
-    "versionCode": 34,
-    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.4.apk"
+    "sha256": "9be5e8ac92913f9a964d0b84ae302bcd26e9f2c7b3f816b3e4c1469c6cdd716b",
+    "versionCode": 35,
+    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.5.apk"
 }

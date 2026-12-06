@@ -1,8 +1,8 @@
 {
-    "changelog": "v1.3.6: Fixes the app closing when you scroll to Best Haul after importing a single contract. PC Companion v1.3.6 adds a ROUTE tab (nearest stop first, with a route star map), a CARGO tab for your detected ship, load tick-off, better ship detection, and updates itself from now on. Update the PC Companion to v1.3.6 too.",
-    "versionName": "1.3.6",
+    "changelog": "v1.3.7: New, easier layout. A Home screen and a bottom bar (Home, Trade, Plan, Haul, System); Haul opens on a big \"you are here\" card with the buttons for this stop and the main button at the bottom; Plan folds contracts into C1/C2 rows; Trade shows filters as chips. PC Companion v1.3.7: one STOPS tab, text size control, cleaner cargo tab. Update the PC Companion to v1.3.7 too.",
+    "versionName": "1.3.7",
     "applicationId": "com.schauler.app",
-    "sha256": "24de3b616f8996c1b2729a4aea636920eea7fef5b288377406d96225f81d23db",
-    "versionCode": 36,
-    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.6.apk"
+    "sha256": "f02f22f56f6c97d1dad7ddeb992d1834939a6afe3b8e6b7ec35fa2e12519817e",
+    "versionCode": 37,
+    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.7.apk"
 }

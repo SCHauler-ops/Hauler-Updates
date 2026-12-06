@@ -1,8 +1,8 @@
 {
-    "changelog": "v1.3.5: Interstellar route star map with jump-gate hints for Stanton, Pyro and Nyx, a rotatable 3D cargo hologram, better contract scanning with mobiGlas-style names and matching colours, trader upgrades, offline ship list, crate splits that fit your ship, and many fixes (camera crash, back button, number fields). Update the PC Companion to v1.3.5 too.",
-    "versionName": "1.3.5",
+    "changelog": "v1.3.6: Fixes the app closing when you scroll to Best Haul after importing a single contract. PC Companion v1.3.6 adds a ROUTE tab (nearest stop first, with a route star map), a CARGO tab for your detected ship, load tick-off, better ship detection, and updates itself from now on. Update the PC Companion to v1.3.6 too.",
+    "versionName": "1.3.6",
     "applicationId": "com.schauler.app",
-    "sha256": "9be5e8ac92913f9a964d0b84ae302bcd26e9f2c7b3f816b3e4c1469c6cdd716b",
-    "versionCode": 35,
-    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.5.apk"
+    "sha256": "24de3b616f8996c1b2729a4aea636920eea7fef5b288377406d96225f81d23db",
+    "versionCode": 36,
+    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.6.apk"
 }

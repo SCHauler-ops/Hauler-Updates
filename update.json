@@ -1,8 +1,8 @@
 {
-    "changelog": "v1.3.8: Live Contract Stack Optimiser (PC mobiGlas auto-scan, Exact Stops default, Profit/Rep Gain/Balanced filters, Best Stack, auto-remembered ship + manual picker); Ship-logical cargo grid packing (Hull B/A one side at a time bottom-then-top with Port/Stbd toggle, Caterpillar modules, Starlancer side bays, main holds first on ramp ships); Vicinity auto-detection before landing with out-of-order stop auto-focus; Live freight elevator box counter; Auto-backhaul suggestions on empty return legs. Update the PC Companion to v1.3.8 too.",
-    "versionName": "1.3.8",
+    "changelog": "v1.3.9: Pre-accept contract stack discovery in mobiGlas (with SCAN NOW + click-through badges over Star Citizen), colour-by-destination across routes/cargo grids/holograms, interactive MY LOAD cargo grid on PC & Android, freight elevator LOAD/UNLOAD platform tracking, and stability/UI polish. Update the PC Companion to v1.3.9 too.",
+    "versionName": "1.3.9",
     "applicationId": "com.schauler.app",
-    "sha256": "4238f85dda8f5f14a626268a24ad4d8efd1350dcdb2059453fbd4b0f458d3220",
-    "versionCode": 38,
-    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.8.apk"
+    "sha256": "5c2ce42dade2dfa2e556a73fb0eb5a0aa4b3901fde1ef629d539604cc90336c5",
+    "versionCode": 39,
+    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.9.apk"
 }

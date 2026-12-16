@@ -1,8 +1,8 @@
 {
-    "changelog": "v1.3.9: Pre-accept contract stack discovery in mobiGlas (with SCAN NOW + click-through badges over Star Citizen), colour-by-destination across routes/cargo grids/holograms, interactive MY LOAD cargo grid on PC & Android, freight elevator LOAD/UNLOAD platform tracking, and stability/UI polish. Update the PC Companion to v1.3.9 too.",
-    "versionName": "1.3.9",
+    "changelog": "v1.4.0: 3D marker routing + 2-opt, UEX fill-in/backhaul with price-age & legal/contraband filter, Ship Fuel & Safety Co-Pilot with exact partial-delivery box breakdown, Guild Rep & top-corridor tracker, persisted & LAN-synced MY LOAD, Lagrange short-name alias parity, polished 2D cargo grids & 3D hologram, and phone -> PC remote controls. Update the PC Companion to v1.4.0 too.",
+    "versionName": "1.4.0",
     "applicationId": "com.schauler.app",
-    "sha256": "5c2ce42dade2dfa2e556a73fb0eb5a0aa4b3901fde1ef629d539604cc90336c5",
-    "versionCode": 39,
-    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.3.9.apk"
+    "sha256": "9c19af0d39683036c860b4f329a108af20bc78673eda1b32ca689c558423c421",
+    "versionCode": 40,
+    "apkUrl": "https://schauler-ops.github.io/Hauler-Updates/releases/Hauler-v1.4.0.apk"
 }
